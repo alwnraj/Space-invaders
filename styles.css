@@ -1,0 +1,56 @@
+@font-face {
+  font-family: "Monogram";
+  src: url("monogram.ttf") format("truetype");
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 25% 20%, rgba(255, 156, 48, 0.16), transparent 28rem),
+    radial-gradient(circle at 80% 75%, rgba(137, 207, 240, 0.12), transparent 24rem),
+    #11110f;
+  color: #f7a83d;
+  font-family: Monogram, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.shell {
+  display: grid;
+  place-items: center;
+  width: 100vw;
+  height: 100vh;
+  padding: clamp(10px, 2vmin, 24px);
+}
+
+canvas {
+  display: block;
+  width: min(100%, 100vh - 20px);
+  max-width: 800px;
+  aspect-ratio: 1;
+  image-rendering: pixelated;
+  border-radius: 8px;
+  box-shadow: 0 22px 80px rgba(0, 0, 0, 0.45);
+  outline: 1px solid rgba(247, 168, 61, 0.28);
+  background: #1d1d1b;
+}
+
+canvas:fullscreen {
+  width: 100vmin;
+  height: 100vmin;
+  max-width: none;
+  border-radius: 0;
+  box-shadow: none;
+}
